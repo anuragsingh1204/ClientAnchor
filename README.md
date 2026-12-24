@@ -310,10 +310,10 @@ This repository does not currently include a license file. If you plan to share 
 
 ## Author
 
-Mohit Yadav
+Anurag Singh
 
-GitHub: https://github.com/19-mohityadav
-Repository: https://github.com/19-mohityadav/ClientAnchor
+GitHub: https://github.com/anuragsingh1204
+Repository: https://github.com/anuragsingh1204/ClientAnchor.git
 
 ---
 
